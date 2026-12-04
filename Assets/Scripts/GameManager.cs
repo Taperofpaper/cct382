@@ -1,4 +1,5 @@
 using UnityEngine;
+using TMPro;
 
 public class GameManager : MonoBehaviour
 {
@@ -6,6 +7,7 @@ public class GameManager : MonoBehaviour
     [Tooltip("The current value to display, as a fraction of Max Health.")]
     public FloatVariableSO currentHealth;
     public FloatVariableSO maxHealth;
+    public TextMeshProUGUI gameOverLabel;
     //[SerializeField] private HandshakeManager handshakeManager;
     void Start()
     {
@@ -15,5 +17,13 @@ public class GameManager : MonoBehaviour
     private void OnApplicationQuit()
     {
         currentHealth.value = maxHealth.value;
+    }
+
+    void Update()
+    {
+        if (currentHealth.value <= 0)
+        {
+            gameOverLabel.gameObject.SetActive(true);
+        }
     }
 }
