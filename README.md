@@ -1,7 +1,7 @@
 **Mechanics**
 
 - Melt Ice
-![](https://github.com/Taperofpaper/cct382/Readme%20Resources/enemy_patrol.gif)
+![](Readme%20Resources/enemy_patrol.gif)
 - Patrolling Enemy AI
 - Hitpoints System / Damage
   
