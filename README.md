@@ -17,7 +17,8 @@
 - Cinemachine -- Allows for 3rd person views and camera controls, as well as fixing the crosshair to the mouse position.
 
 **How to Run the Build**
-Download the Build_Latest.zip, extract it, then run the associated Unity .exe inside.
+
+Download **Build_Latest.zip**, extract it, then run the associated Unity .exe inside.
 
 **External libraries / Assets used:**
 
